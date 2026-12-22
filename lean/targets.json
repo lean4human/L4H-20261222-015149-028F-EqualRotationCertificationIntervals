@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "bb5338b6ed926b2e429591294b8bb20f79e1f76f283fa135365ff2f7c9e8bc50",
-      "source": {
-        "revision": "2857fab09d614d44b95ddc2f5434af83351e298d",
-        "path": "README.md",
-        "sha256": "a16911fa0a082a213252db461c784f663f89c7ecd0214e52f43b08412d85a450",
-        "authors": [
-          "Francesco Carli",
-          "Dario Melegari",
-          "Paolo Solinas"
-        ],
-        "locator": "Page 8, Section V.B, Figure 2 and Equation (23), and page 9, Section VI, comparison paragraph",
-        "prior_credit": "Carli, Melegari and Solinas state the domains and maximal values in Section V.B and repeat the certification ranges in Section VI. Earlier Nath et al. and the CSD Lean4 result describe the LGI violation; neither provides the whole two-parameter interval classification stated here."
-      },
       "reading": {
         "en": {
           "statement": "Define the nonnegative LGI violation as $\\alpha(\\theta)=\\max(0,2\\cos\\theta(1-\\cos\\theta))$ and the intermediate NSIT violation as $v(\\theta)=\\sin^2\\theta/4$. For every real angle, $0\\leq\\alpha\\leq1/2$ and $0\\leq v\\leq1/4$. On $[0,2\\pi]$, $\\alpha>0$ holds precisely on $(0,\\pi/2)\\cup(3\\pi/2,2\\pi)$ and $v>0$ holds precisely away from $0,\\pi,2\\pi$. Maximum $\\alpha=1/2$ occurs exactly at $\\pi/3,5\\pi/3$ and maximum $v=1/4$ occurs exactly at $\\pi/2,3\\pi/2$.",
@@ -37,7 +23,45 @@
           "title": "等角旋转的精确认证区间及最大违背",
           "value": "逐项核验原文同角旋转模型的精确概率及熵。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "All interval endpoints, including zero, pi over two, pi, three pi over two and two pi. The maximum classifications are restricted to one full period.",
+        "correspondence": {
+          "conclusion": "Define the nonnegative LGI violation as $\\alpha(\\theta)=\\max(0,2\\cos\\theta(1-\\cos\\theta))$ and the intermediate NSIT violation as $v(\\theta)=\\sin^2\\theta/4$. For every real angle, $0\\leq\\alpha\\leq1/2$ and $0\\leq v\\leq1/4$. On $[0,2\\pi]$, $\\alpha>0$ holds precisely on $(0,\\pi/2)\\cup(3\\pi/2,2\\pi)$ and $v>0$ holds precisely away from $0,\\pi,2\\pi$. Maximum $\\alpha=1/2$ occurs exactly at $\\pi/3,5\\pi/3$ and maximum $v=1/4$ occurs exactly at $\\pi/2,3\\pi/2$.",
+          "correspondence": "Equation (23) gives the raw LGI excess and exact v, while Figure 2 explicitly clips alpha to zero in the nonviolating region. The two inequalities and every range and equality are encoded directly.",
+          "definitions": "The real angle is arbitrary for the two global violation bounds; the interval and equality classifications use zero through two pi inclusive. The nonnegative part convention for alpha matches Figure 2, whose central region displays alpha equal to zero.",
+          "hypotheses": "The real angle is arbitrary for the two global violation bounds; the interval and equality classifications use zero through two pi inclusive. The nonnegative part convention for alpha matches Figure 2, whose central region displays alpha equal to zero.",
+          "reviewer": "site-review-M7fWn08VPcsYQsAkHZG0vowocLdYTw6jvYYjQrDHxYA",
+          "scope": "Page 8, Section V.B, Figure 2 and Equation (23), and page 9, Section VI, comparison paragraph",
+          "source_statement": "Define the nonnegative LGI violation as $\\alpha(\\theta)=\\max(0,2\\cos\\theta(1-\\cos\\theta))$ and the intermediate NSIT violation as $v(\\theta)=\\sin^2\\theta/4$. For every real angle, $0\\leq\\alpha\\leq1/2$ and $0\\leq v\\leq1/4$. On $[0,2\\pi]$, $\\alpha>0$ holds precisely on $(0,\\pi/2)\\cup(3\\pi/2,2\\pi)$ and $v>0$ holds precisely away from $0,\\pi,2\\pi$. Maximum $\\alpha=1/2$ occurs exactly at $\\pi/3,5\\pi/3$ and maximum $v=1/4$ occurs exactly at $\\pi/2,3\\pi/2$."
+        },
+        "dependencies": "Finite Boolean sums and real trigonometric and logarithmic functions from Mathlib. All probability definitions are included in the standalone target.",
+        "domains": "The real angle is arbitrary for the two global violation bounds; the interval and equality classifications use zero through two pi inclusive. The nonnegative part convention for alpha matches Figure 2, whose central region displays alpha equal to zero.",
+        "evidence": {
+          "audit_sha256": "fcc62552885ac510a2600d30e13e37ab464afada885fdeb6d7517a3bcf76664f",
+          "owner_pull_request": 1,
+          "proposal_sha256": "1f4937af0a06887f66424ba6fb2ff1036c5d89ac062bfc5be2ca6338a1641d3f"
+        },
+        "nonvacuity": "At pi over three the LGI violation equals one half. At pi over two the NSIT violation equals one quarter while the LGI violation is zero.",
+        "preparer": "site-publication-2857fab09d614d44b95ddc2f5434af83351e298d",
+        "reviewer": "site-review-M7fWn08VPcsYQsAkHZG0vowocLdYTw6jvYYjQrDHxYA",
+        "source_sha256": "a16911fa0a082a213252db461c784f663f89c7ecd0214e52f43b08412d85a450",
+        "target_digest": "bb5338b6ed926b2e429591294b8bb20f79e1f76f283fa135365ff2f7c9e8bc50"
+      },
+      "source": {
+        "authors": [
+          "Francesco Carli",
+          "Dario Melegari",
+          "Paolo Solinas"
+        ],
+        "locator": "Page 8, Section V.B, Figure 2 and Equation (23), and page 9, Section VI, comparison paragraph",
+        "path": "README.md",
+        "prior_credit": "Carli, Melegari and Solinas state the domains and maximal values in Section V.B and repeat the certification ranges in Section VI. Earlier Nath et al. and the CSD Lean4 result describe the LGI violation; neither provides the whole two-parameter interval classification stated here.",
+        "revision": "2857fab09d614d44b95ddc2f5434af83351e298d",
+        "sha256": "a16911fa0a082a213252db461c784f663f89c7ecd0214e52f43b08412d85a450"
+      },
+      "state": "ready",
+      "target_digest": "bb5338b6ed926b2e429591294b8bb20f79e1f76f283fa135365ff2f7c9e8bc50"
     }
   }
 }
