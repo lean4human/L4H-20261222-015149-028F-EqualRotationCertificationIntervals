@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At zero and two pi the cosine is one, so alpha and v vanish. At pi over two and three pi over two the cosine is zero, so alpha vanishes while v is maximal. At pi the cosine is minus one, the raw excess is minus four and v vanishes. Each endpoint is included or excluded exactly as in the source.",
+      "clause": "equalRotationCertificationIntervals",
+      "conclusion": "Alpha lies between zero and one half and v between zero and one quarter. On the period alpha is positive exactly on the two open outer intervals and v exactly away from zero, pi and two pi; alpha equals one half exactly at pi over three and five pi over three, and v equals one quarter exactly at pi over two and three pi over two.",
+      "definitions": "Alpha is the positive part of twice the cosine times one minus the cosine, the raw alpha of Equation 23 clipped to zero as in the caption of Figure 2. The quantity v is one quarter of the squared sine, the v of Equation 23.",
+      "dependencies": "Only Mathlib real cosine, sine, pi, max and order. The file elaborates with Lean 4.35.0 and Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679 without messages, and I proved the target from the injectivity of the cosine between zero and pi.",
+      "hypotheses": "There is no hypothesis beyond the closed period for the classifications. The identification of these scalars with the model excess and NSIT violation is supplied by points 2 and 1, which match the source.",
+      "nonvacuity": "At pi over three alpha is one half and v is three sixteenths. At two pi over three alpha is zero and v is three sixteenths, which I checked in Lean, so every classification has both true and false instances.",
+      "quantifiers": "The two global bounds hold for every real angle. The four classifications quantify over angles in the closed interval from zero to two pi, the period the paper uses in Figure 2 and in the conclusion.",
+      "scope_and_credit": "The clause covers the certification comparison of Section V B and the ranges in Section VI. It credits Carli, Melegari and Solinas, and Nath and coauthors for the two-time protocol and the qubit bound on alpha.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "1f4937af0a06887f66424ba6fb2ff1036c5d89ac062bfc5be2ca6338a1641d3f",
+  "repository": "lean4human/L4H-20261222-015149-028F-EqualRotationCertificationIntervals",
+  "reviewer_operation": "site-review-M7fWn08VPcsYQsAkHZG0vowocLdYTw6jvYYjQrDHxYA",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The source passage is Equation 23, Figure 2 with its caption, the sentences of Section V B on where each violation is nonzero, the maxima named in Section V C and the ranges repeated in Section VI. The clause states both global bounds, both positivity classifications and both maximizer classifications on the closed period, so the whole comparison is covered.",
+  "source_digest": "a16911fa0a082a213252db461c784f663f89c7ecd0214e52f43b08412d85a450",
+  "target_id": "proposition"
+}
