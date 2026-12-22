@@ -9,5 +9,35 @@
   "harness_revision": "1380b21ebd6fb5b4bdfead5e585487f932178f23",
   "repository": "lean4human/L4H-20261222-015149-028F-EqualRotationCertificationIntervals",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "bb5338b6ed926b2e429591294b8bb20f79e1f76f283fa135365ff2f7c9e8bc50",
+      "source": {
+        "revision": "2857fab09d614d44b95ddc2f5434af83351e298d",
+        "path": "README.md",
+        "sha256": "a16911fa0a082a213252db461c784f663f89c7ecd0214e52f43b08412d85a450",
+        "authors": [
+          "Francesco Carli",
+          "Dario Melegari",
+          "Paolo Solinas"
+        ],
+        "locator": "Page 8, Section V.B, Figure 2 and Equation (23), and page 9, Section VI, comparison paragraph",
+        "prior_credit": "Carli, Melegari and Solinas state the domains and maximal values in Section V.B and repeat the certification ranges in Section VI. Earlier Nath et al. and the CSD Lean4 result describe the LGI violation; neither provides the whole two-parameter interval classification stated here."
+      },
+      "reading": {
+        "en": {
+          "statement": "Define the nonnegative LGI violation as $\\alpha(\\theta)=\\max(0,2\\cos\\theta(1-\\cos\\theta))$ and the intermediate NSIT violation as $v(\\theta)=\\sin^2\\theta/4$. For every real angle, $0\\leq\\alpha\\leq1/2$ and $0\\leq v\\leq1/4$. On $[0,2\\pi]$, $\\alpha>0$ holds precisely on $(0,\\pi/2)\\cup(3\\pi/2,2\\pi)$ and $v>0$ holds precisely away from $0,\\pi,2\\pi$. Maximum $\\alpha=1/2$ occurs exactly at $\\pi/3,5\\pi/3$ and maximum $v=1/4$ occurs exactly at $\\pi/2,3\\pi/2$.",
+          "title": "Exact certification intervals and maximal violations of equal rotations",
+          "value": "Figure 2 and the surrounding text compare exact certification domains and maxima, including the endpoints. The target formalizes that whole scalar comparison including both iff conditions and both exact maximizers."
+        },
+        "zh": {
+          "statement": "定义非负 LGI 违背 $\\alpha(\\theta)=\\max(0,2\\cos\\theta(1-\\cos\\theta))$ 和中间 NSIT 违背 $v(\\theta)=\\sin^2\\theta/4$。任意实角度均有 $0\\leq\\alpha\\leq1/2$、$0\\leq v\\leq1/4$。在 $[0,2\\pi]$ 上，$\\alpha>0$ 当且仅当角度处于 $(0,\\pi/2)\\cup(3\\pi/2,2\\pi)$，$v>0$ 当且仅当角度不同于 $0,\\pi,2\\pi$。各自最大值的完整取等角分别为 $\\pi/3,5\\pi/3$ 和 $\\pi/2,3\\pi/2$。",
+          "title": "等角旋转的精确认证区间及最大违背",
+          "value": "逐项核验原文同角旋转模型的精确概率及熵。"
+        }
+      }
+    }
+  }
 }
